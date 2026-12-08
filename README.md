@@ -1,8 +1,8 @@
-# LoanIQ - Loan Eligibility and Credit Risk Assessment
+# LoanGuard - Loan Eligibility and Credit Risk Assessment
 
 A Laravel web application that scores a loan application and returns an eligibility decision: a public application form, a rule-based risk engine, and an admin dashboard with charts and filters.
 
-Built as a graduation project.
+Built as a graduation project. The Python scoring service that goes with it is published separately as [LoanGuard Risk Assessment API](https://github.com/habiba-ahmed-dev/loanguard-risk-api).
 
 ## What it does
 
